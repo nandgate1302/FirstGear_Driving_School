@@ -147,7 +147,7 @@ export function EnquiryForm() {
             onChange={(e) => setCourseCode(e.target.value as CourseCode)}
             className="h-11 w-full rounded-lg border border-zinc-300 bg-white px-3 text-sm text-zinc-950 focus:border-zinc-950 focus:outline-none focus:ring-1 focus:ring-zinc-950"
           >
-            <option value="CAR_LICENCE">Car + Licence (₹10,500)</option>
+            <option value="CAR_LICENCE">Car + Bike (₹10,500)</option>
             <option value="CAR_LEARNER">Car Learner (₹7,500)</option>
             <option value="TWO_WHEELER">Two-Wheeler (₹3,500)</option>
             <option value="REFRESHER">Refresher (₹700/lesson)</option>

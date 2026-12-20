@@ -27,9 +27,11 @@ INSERT INTO courses (
 (
     'CAR_LICENCE',
     'Car + Licence Complete Package',
+    'Car + Bike Complete Package',
     'CAR',
     8500.00, 2000.00, 20, 45, TRUE, TRUE, 4, TRUE,
     'Everything in Car Learner plus RTO licence forms, driving test booking, and school car on test day (₹10,500 total base before GST on school fee).'
+    'Everything in Car Learner plus bike riding training, RTO licence forms, driving test booking, and school vehicle on test day (₹10,500 total base before GST on school fee).'
 ),
 (
     'REFRESHER',

@@ -43,15 +43,15 @@ const COURSES = [
   },
   {
     code: "MOST POPULAR",
-    name: "Car + Licence",
+    name: "Car + Bike",
     price: "₹10,500",
     unit: "all-inclusive base",
-    lessons: "20 lessons · 45 min each",
+    lessons: "20 car + 10 bike lessons",
     featured: true,
     features: [
       "Everything in Car Learner",
-      "RTO learner & permanent licence paperwork",
-      "Test booking + practice car on test day",
+      "10 practical bike riding lessons included",
+      "RTO paperwork + test-day vehicle support",
     ],
   },
   {
@@ -241,16 +241,16 @@ export default function HomePage() {
 
         {/* Courses Section */}
         <section id="courses" className="scroll-mt-24 space-y-8">
-          <div className="flex flex-col gap-2 border-b border-zinc-200 pb-5 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col gap-2 border-b border-zinc-300 pb-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-500">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-600">
                 Courses &amp; Pricing
               </p>
               <h2 className="mt-1 text-3xl font-bold tracking-tight text-zinc-950">
                 Four clear packages. Zero hidden fees.
               </h2>
             </div>
-            <p className="text-xs text-zinc-500">
+            <p className="text-xs font-medium text-zinc-600">
               GST invoices separate school fees from government RTO charges.
             </p>
           </div>
@@ -261,8 +261,8 @@ export default function HomePage() {
                 key={course.name}
                 className={
                   course.featured
-                    ? "fg-card relative flex flex-col justify-between overflow-hidden rounded-2xl border border-zinc-950 bg-zinc-950 p-6 text-white shadow-sm"
-                    : "fg-card flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-6 text-zinc-950 shadow-sm"
+                    ? "fg-card relative flex flex-col justify-between overflow-hidden rounded-2xl border border-zinc-950 bg-zinc-950 p-6 text-white shadow-md"
+                    : "fg-card flex flex-col justify-between rounded-2xl border border-zinc-300 bg-white p-6 text-zinc-950 shadow-[0_2px_8px_rgba(0,0,0,0.06)]"
                 }
               >
                 {course.featured && <CardDotPattern className="text-white/10" />}
@@ -338,8 +338,8 @@ export default function HomePage() {
 
         {/* How It Works */}
         <section id="how-it-works" className="scroll-mt-24 space-y-8">
-          <div className="border-b border-zinc-200 pb-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-500">
+          <div className="border-b border-zinc-300 pb-5">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-600">
               How It Works
             </p>
             <h2 className="mt-1 text-3xl font-bold tracking-tight text-zinc-950">
@@ -353,13 +353,13 @@ export default function HomePage() {
               return (
                 <div
                   key={item.step}
-                  className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm"
+                  className="rounded-2xl border border-zinc-300 bg-white p-6 shadow-[0_2px_8px_rgba(0,0,0,0.06)]"
                 >
                   <div className="flex items-center justify-between">
-                    <p className="text-xs font-bold tabular-nums tracking-widest text-zinc-400">
+                    <p className="text-xs font-bold tabular-nums tracking-widest text-zinc-600">
                       STEP {item.step}
                     </p>
-                    <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-900">
+                    <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-300 bg-zinc-100 text-zinc-950">
                       <StepIcon className="h-4 w-4" aria-hidden="true" />
                     </div>
                   </div>
@@ -373,16 +373,16 @@ export default function HomePage() {
         </section>
         {/* Public Enquiry Form */}
         <section id="enquire" className="scroll-mt-24 space-y-6">
-          <div className="flex flex-col gap-2 border-b border-zinc-200 pb-5 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col gap-2 border-b border-zinc-300 pb-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-500">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-600">
                 Enquire Now
               </p>
               <h2 className="mt-1 text-3xl font-bold tracking-tight text-zinc-950">
                 Questions or want a trial lesson?
               </h2>
             </div>
-            <p className="text-xs text-zinc-500">
+            <p className="text-xs font-medium text-zinc-600">
               Goes straight to our front desk for a quick callback.
             </p>
           </div>
@@ -391,9 +391,9 @@ export default function HomePage() {
       </main>
 
       {/* Minimal Footer */}
-      <footer className="mt-12 border-t border-zinc-200/80">
+      <footer className="mt-12 border-t border-zinc-300">
         <div className="flex w-full items-center justify-center px-4 py-6 sm:px-6 lg:px-8">
-          <p className="text-xs leading-relaxed tracking-[0.01em] text-zinc-500">
+          <p className="text-xs leading-relaxed tracking-[0.01em] text-zinc-600">
             © {new Date().getFullYear()} FirstGear Driving School, Pune (MH-12). All rights reserved.
           </p>
         </div>
